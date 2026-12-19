@@ -1,6 +1,8 @@
 # CanvasTTY Context
 
-> **Requires the CanvasTTY core with plugin API v2** (plugin services, launch contributors, session environments, decision hooks, plugin tools and card actions, `launch.delegable` and `cards:decorate`). CanvasTTY 1.7.0 and earlier do not have these extension points, so installing it there fails the manifest check.
+**Install in [CanvasTTY 2.0.0](https://github.com/howdeploy/CanvasTTY/releases/tag/v2.0.0)** · Plugin 0.1.1 · API v2
+
+In **Settings → Plugins**, paste `https://github.com/BIackFIame/canvastty-plugin-context` and choose **Inspect**. Review the permissions before installing. To start the service, review its native code separately under **Settings → Agents → Extension native code**.
 
 Project rules for agents in [CanvasTTY](https://github.com/howdeploy/CanvasTTY): the conventions you would otherwise
 repeat in every prompt, kept per project and sent to Claude Code, Codex, Grok, Qwen Code or Pi when you launch with Send rules.
@@ -110,3 +112,9 @@ npm test
 ```
 
 After editing source files or either README, run `npm install`, then `npm run build` and repeat `npm test`. The build refreshes file sizes and SHA-256 digests in the [manifest](canvastty.plugin.json).
+
+To run integration checks, point to a local CanvasTTY checkout at tag `v2.0.0`.
+
+```sh
+CANVASTTY_REPO=/path/to/CanvasTTY npm test
+```

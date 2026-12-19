@@ -1,7 +1,7 @@
 {
   "license": "MIT",
   "name": "canvastty-plugin-context",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "CanvasTTY plugin: project rules for agents — scoped rules, convention imports from project files, delivered at launch with \"Send rules\" and answered to orchestrators.",
